@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-2vbm#r7u6y3ieaej9)_xh9b4dc6y#p6acq1y=sn_gvq@sh7@4f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1']
 
 
 # Application definition
@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'sportsmen',
 ]
 
 MIDDLEWARE = [
@@ -115,3 +116,10 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+
+
+import os   # 确保文件顶部已导入 os（如果没有，请添加）
+
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'
